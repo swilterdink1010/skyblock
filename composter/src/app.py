@@ -327,9 +327,9 @@ def main():
                             if upgrade_states[upgrade]["value"] in [float("inf"), float("-inf")]:
                                 data = pd.DataFrame(data={"Profit Change": 0, "Upgrade Cost": [upgrade_states[upgrade]["cost"]]})
                             elif upgrade_states[upgrade]["value"] < 0:
-                                data = pd.DataFrame(data={"Cost per -10,000/hr": [upgrade_states[upgrade]["value"]*-10000 if upgrade_states[upgrade]["value"] >= -100_000_000 else r"\> 1,000,000,000,000.0"], "Upgrade Cost": [upgrade_states[upgrade]["cost"]]})
+                                data = pd.DataFrame(data={"Cost per -1,000/hr": [upgrade_states[upgrade]["value"]*-1000 if upgrade_states[upgrade]["value"] >= -1_000_000_000 else r"\> 1,000,000,000,000.0"], "Upgrade Cost": [upgrade_states[upgrade]["cost"]]})
                             else:
-                                data = pd.DataFrame(data={"Cost per 10,000/hr": [upgrade_states[upgrade]["value"]*10000 if upgrade_states[upgrade]["value"] <= 100_000_000 else r"\> 1,000,000,000,000.0"], "Upgrade Cost": [upgrade_states[upgrade]["cost"]]})
+                                data = pd.DataFrame(data={"Cost per 1,000/hr": [upgrade_states[upgrade]["value"]*1000 if upgrade_states[upgrade]["value"] <= 1_000_000_000 else r"\> 1,000,000,000,000.0"], "Upgrade Cost": [upgrade_states[upgrade]["cost"]]})
                             st.table(data.style.format(precision=1, thousands=","))
                         items, copper = mats_to_upgrade(state, upgrade_states[upgrade]["state"])
                         with st.expander(f"Materials to Upgrade"):
