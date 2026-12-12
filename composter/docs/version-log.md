@@ -1,6 +1,6 @@
 # Version Log
 
-## 2026-11-30 | v0.0.1 - Active
+## 2026-11-30 | v0.0.1
 
 > Initial beta release
 
@@ -34,3 +34,8 @@ Barebones tool release with 4 different tool tabs, API profile data fetching, an
         - Includes buy/sell mode options and a toggle between target profit per hour and profit per refill.
 
     - Shows the cost to purchase the suggested upgrades and the materials required for the suggested upgrades.
+
+## 2026-12-2026 | v0.0.2 - Active
+
+- Added all matter and fuel sources to the tool.
+  - Matter and fuel sources are dynamically sorted by cost per hour.
