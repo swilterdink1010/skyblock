@@ -412,22 +412,22 @@ def main():
                     matter_col, fuel_col = st.columns(2)
                     
                     with matter_col:
-                        st.selectbox("Organic Matter Source:", cc.ORGANIC_MATTER_SOURCES.keys(), format_func=lambda x: cc.ORGANIC_MATTER_SOURCES[x]["pretty_print"], key="matter")
+                        st.selectbox("Organic Matter Source:", sorted(cc.ORGANIC_MATTER_SOURCES.keys(), key=lambda x: state.get_matter_cost_hr(x, st.session_state["buy_mode"])), format_func=lambda x: cc.ORGANIC_MATTER_SOURCES[x]["pretty_print"], key="matter")
                         
                         txt_col = st.columns([3, 1])
                         with txt_col[0]:
-                            f"Refill Cost: :orange[{round(state.get_matter_cost_refill(matter, buy_mode=st.session_state["buy_mode"]), 1):,}]"
+                            f"Refill Cost: :orange[{round(state.get_matter_cost_refill(st.session_state["matter"], buy_mode=st.session_state["buy_mode"]), 1):,}]"
                         with txt_col[1]:
-                            st.markdown(f":gray[x{state.get_matter_items_refill(matter):>10,}]", text_alignment="right")
+                            st.markdown(f":gray[x{state.get_matter_items_refill(st.session_state["matter"]):>10,}]", text_alignment="right")
                     
                     with fuel_col:
-                        st.selectbox("Fuel Source:", cc.FUEL_SOURCES.keys(), format_func=lambda x: cc.FUEL_SOURCES[x]["pretty_print"], key="fuel")
+                        st.selectbox("Fuel Source:", sorted(cc.FUEL_SOURCES.keys(), key=lambda x: state.get_fuel_cost_hr(x, st.session_state["buy_mode"])), format_func=lambda x: cc.FUEL_SOURCES[x]["pretty_print"], key="fuel")
                         
                         txt_col = st.columns([3, 1])
                         with txt_col[0]:
-                            f"Refill Cost: :orange[{round(state.get_fuel_cost_refill(fuel, buy_mode=st.session_state["buy_mode"]), 1):,}]"
+                            f"Refill Cost: :orange[{round(state.get_fuel_cost_refill(st.session_state["fuel"], buy_mode=st.session_state["buy_mode"]), 1):,}]"
                         with txt_col[1]:
-                            st.markdown(f":gray[x{state.get_fuel_items_refill(fuel):>10,}]", text_alignment="right")
+                            st.markdown(f":gray[x{state.get_fuel_items_refill(st.session_state["fuel"]):>10,}]", text_alignment="right")
                 
         
         with uptime_tab:

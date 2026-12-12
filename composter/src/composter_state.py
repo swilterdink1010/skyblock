@@ -41,7 +41,11 @@ class ComposterState:
     def get_fuel_cost_hr(self, fuel_source: str, buy_mode: Literal["order", "instant"] = "instant") -> float:
         if buy_mode not in hyapi.BUY_PRICE_FIELD:
             raise ValueError(f"Invalid buy_mode {buy_mode!r}: expected 'instant' or 'order'")
-        return hyapi.get_bz_price(fuel_source, field=hyapi.BUY_PRICE_FIELD[buy_mode])*self.get_fuel_items_hr(fuel_source)
+        if not cc.FUEL_SOURCES[fuel_source].get("cost"):
+            cost = hyapi.get_bz_price(fuel_source, field=hyapi.BUY_PRICE_FIELD[buy_mode])
+        else:
+            cost = cc.FUEL_SOURCES[fuel_source]["cost"]
+        return cost*self.get_fuel_items_hr(fuel_source)
     
         
     def get_fuel_items_refill(self, fuel_source: str) -> int:
@@ -51,7 +55,11 @@ class ComposterState:
     def get_fuel_cost_refill(self, fuel_source: str, buy_mode: Literal["instant", "order"] = "instant") -> float:
         if buy_mode not in hyapi.BUY_PRICE_FIELD:
             raise ValueError(f"Invalid buy_mode {buy_mode!r}: expected 'instant' or 'order'")
-        return hyapi.get_bz_price(fuel_source, field=hyapi.BUY_PRICE_FIELD[buy_mode])*self.get_fuel_items_refill(fuel_source)
+        if not cc.FUEL_SOURCES[fuel_source].get("cost"):
+            cost = hyapi.get_bz_price(fuel_source, field=hyapi.BUY_PRICE_FIELD[buy_mode])
+        else:
+            cost = cc.FUEL_SOURCES[fuel_source]["cost"]
+        return cost*self.get_fuel_items_refill(fuel_source)
     
     
     def get_matter_used_hr(self) -> float:
@@ -65,7 +73,11 @@ class ComposterState:
     def get_matter_cost_hr(self, matter_source: str, buy_mode: Literal["instant", "order"] = "instant") -> float:
         if buy_mode not in hyapi.BUY_PRICE_FIELD:
             raise ValueError(f"Invalid buy_mode {buy_mode!r}: expected 'instant' or 'order'")
-        return hyapi.get_bz_price(matter_source, field=hyapi.BUY_PRICE_FIELD[buy_mode])*self.get_matter_items_hr(matter_source)
+        if not cc.ORGANIC_MATTER_SOURCES[matter_source].get("cost"):
+            cost = hyapi.get_bz_price(matter_source, field=hyapi.BUY_PRICE_FIELD[buy_mode])
+        else:
+            cost = cc.ORGANIC_MATTER_SOURCES[matter_source]["cost"]
+        return cost*self.get_matter_items_hr(matter_source)
     
     
     def get_matter_items_refill(self, matter_source: str) -> int:
@@ -75,7 +87,11 @@ class ComposterState:
     def get_matter_cost_refill(self, matter_source: str, buy_mode: Literal["instant", "order"] = "instant") -> float:
         if buy_mode not in hyapi.BUY_PRICE_FIELD:
             raise ValueError(f"Invalid buy_mode {buy_mode!r}: expected 'instant' or 'order'")
-        return hyapi.get_bz_price(matter_source, field=hyapi.BUY_PRICE_FIELD[buy_mode])*self.get_matter_items_refill(matter_source)
+        if not cc.ORGANIC_MATTER_SOURCES[matter_source].get("cost"):
+            cost = hyapi.get_bz_price(matter_source, field=hyapi.BUY_PRICE_FIELD[buy_mode])
+        else:
+            cost = cc.ORGANIC_MATTER_SOURCES[matter_source]["cost"]
+        return cost*self.get_matter_items_refill(matter_source)
     
     
     def get_compost_generated_hr(self) -> float:

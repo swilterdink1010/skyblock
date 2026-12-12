@@ -54,25 +54,270 @@ ATTRIBUTE_STACKS_PER_LEVEL = {
 }
 
 ORGANIC_MATTER_SOURCES = {
-    "BOX_OF_SEEDS": {
-        "pretty_print": "Box of Seeds",
+    "CROPIE": {
+        "pretty_print": "Cropie",
+        "value": 2500,
+    },
+    "SQUASH": {
+        "pretty_print": "Squash",
+        "value": 10000,
+    },
+    "FERMENTO": {
+        "pretty_print": "Fermento",
+        "value": 20000,
+    },
+    "CONDENSED_FERMENTO": {
+        "pretty_print": "Condensed Fermento",
+        "value": 180000,
+    },
+    "HELIANTHUS": {
+        "pretty_print": "Helianthus",
+        "value": 30000,
+    },
+    "CONDENSED_HELIANTHUS": {
+        "pretty_print": "Condensed Helianthus",
+        "value": 270000,
+    },
+    "FLOWERING_BOUQUET": {
+        "pretty_print": "Flowering Bouquet",
+        "value": 6000,
+    },
+    "FINE_FLOUR": {
+        "pretty_print": "Fine Flour",
+        "value": 150,
+    },
+    "WHEAT": {
+        "pretty_print": "Wheat",
+        "value": 1,
+    },
+    "ENCHANTED_BREAD": {
+        "pretty_print": "Enchanted Bread",
+        "value": 60,
+    },
+    "ENCHANTED_WHEAT": {
+        "pretty_print": "Enchanted Wheat",
+        "value": 160,
+    },
+    "ENCHANTED_HAY_BALE": {
+        "pretty_print": "Enchanted Hay Bale",
         "value": 25600,
+    },
+    "SEEDS": {
+        "pretty_print": "Seeds",
+        "value": 1,
     },
     "ENCHANTED_SEEDS": {
         "pretty_print": "Enchanted Seeds",
         "value": 160,
-    }
+    },
+    "BOX_OF_SEEDS": {
+        "pretty_print": "Box of Seeds",
+        "value": 25600,
+    },
+    "CARROT_ITEM": {
+        "pretty_print": "Carrot",
+        "value": 0.29,
+    },
+    "ENCHANTED_CARROT": {
+        "pretty_print": "Enchanted Carrot",
+        "value": 46.4,
+    },
+    "ENCHANTED_GOLDEN_CARROT": {
+        "pretty_print": "Enchanted Golden Carrot",
+        "value": 5939.2,
+    },
+    "POTATO_ITEM": {
+        "pretty_print": "Potato",
+        "value": 0.33,
+    },
+    "POISONOUS_POTATO": {
+        "pretty_print": "Poisonous Potato",
+        "value": 0.33,
+    },
+    "ENCHANTED_POTATO": {
+        "pretty_print": "Enchanted Potato",
+        "value": 52.8,
+    },
+    "ENCHANTED_POISONOUS_POTATO": {
+        "pretty_print": "Enchanted Poisonous Potato",
+        "value": 52.8,
+    },
+    "ENCHANTED_BAKED_POTATO": {
+        "pretty_print": "Enchanted Baked Potato",
+        "value": 8448,
+    },
+    "PUMPKIN": {
+        "pretty_print": "Pumpkin",
+        "value": 1,
+    },
+    "ENCHANTED_PUMPKIN": {
+        "pretty_print": "Enchanted Pumpkin",
+        "value": 160,
+    },
+    "POLISHED_PUMPKIN": {
+        "pretty_print": "Polished Pumpkin",
+        "value": 25600,
+    },
+    "MELON": {
+        "pretty_print": "Melon Slice",
+        "value": 0.2,
+    },
+    "MELON_BLOCK": {
+        "pretty_print": "Melon",
+        "value": 1.8,
+    },
+    "ENCHANTED_MELON": {
+        "pretty_print": "Enchanted Melon Slice",
+        "value": 32,
+    },
+    "ENCHANTED_MELON_BLOCK": {
+        "pretty_print": "Enchanted Melon",
+        "value": 5120,
+    },
+    "RED_MUSHROOM": {
+        "pretty_print": "Red Mushroom",
+        "value": 1,
+    },
+    "HUGE_MUSHROOM_2": {
+        "pretty_print": "Red Mushroom Block",
+        "value": 9,
+    },
+    "ENCHANTED_RED_MUSHROOM": {
+        "pretty_print": "Enchanted Red Mushroom",
+        "value": 160,
+    },
+    "ENCHANTED_HUGE_MUSHROOM_2": {
+        "pretty_print": "Enchanted Red Mushroom Block",
+        "value": 5184,
+    },
+    "BROWN_MUSHROOM": {
+        "pretty_print": "Brown Mushroom",
+        "value": 1,
+    },
+    "HUGE_MUSHROOM_1": {
+        "pretty_print": "Brown Mushroom Block",
+        "value": 9,
+    },
+    "ENCHANTED_BROWN_MUSHROOM": {
+        "pretty_print": "Enchanted Brown Mushroom",
+        "value": 160,
+    },
+    "ENCHANTED_HUGE_MUSHROOM_1": {
+        "pretty_print": "Enchanted Brown Mushroom Block",
+        "value": 5184,
+    },
+    "INK_SACK:3": {
+        "pretty_print": "Cocoa Beans",
+        "value": 0.4,
+    },
+    "ENCHANTED_COCOA": {
+        "pretty_print": "Enchanted Cocoa Bean",
+        "value": 64,
+    },
+    "CACTUS": {
+        "pretty_print": "Cactus",
+        "value": 0.5,
+    },
+    "ENCHANTED_CACTUS_GREEN": {
+        "pretty_print": "Enchanted Cactus Green",
+        "value": 80,
+    },
+    "ENCHANTED_CACTUS": {
+        "pretty_print": "Enchanted Cactus",
+        "value": 12800,
+    },
+    "SUGAR_CANE": {
+        "pretty_print": "Sugar Cane",
+        "value": 0.5,
+    },
+    "ENCHANTED_SUGAR": {
+        "pretty_print": "Enchanted Sugar",
+        "value": 80,
+    },
+    "ENCHANTED_PAPER": {
+        "pretty_print": "Enchanted Paper",
+        "value": 96,
+    },
+    "ENCHANTED_SUGAR_CANE": {
+        "pretty_print": "Enchanted Sugar Cane",
+        "value": 12800,
+    },
+    "NETHER_STALK": {
+        "pretty_print": "Nether Wart",
+        "value": 0.33,
+    },
+    "ENCHANTED_NETHER_STALK": {
+        "pretty_print": "Enchanted Nether Wart",
+        "value": 52.8,
+    },
+    "MUTANT_NETHER_STALK": {
+        "pretty_print": "Mutant Nether Wart",
+        "value": 8448,
+    },
 }
 
 FUEL_SOURCES = {
+    "ENCHANTED_DANDELION": {
+        "pretty_print": "Enchanted Dandelion",
+        "value": 360,
+    },
+    "ENCHANTED_POPPY": {
+        "pretty_print": "Enchanted Poppy",
+        "value": 1024,
+    },
+    "BIOFUEL": {
+        "pretty_print": "Biofuel",
+        "value": 3000,
+        "cost": 5000,
+    },
+    "VOLTA": {
+        "pretty_print": "Volta",
+        "value": 10000,
+    },
+    "OIL_BARREL": {
+        "pretty_print": "Oil Barrel",
+        "value": 10000,
+    },
+    "CLAW_FOSSIL": {
+        "pretty_print": "Claw Fossil",
+        "value": 50000,
+    },
+    "CLUBBED_FOSSIL": {
+        "pretty_print": "Clubbed Fossil",
+        "value": 50000,
+    },
+    "FOOTPRINT_FOSSIL": {
+        "pretty_print": "Footprint Fossil",
+        "value": 50000,
+    },
+    "SPINE_FOSSIL": {
+        "pretty_print": "Spine Fossil",
+        "value": 50000,
+    },
+    "TUSK_FOSSIL": {
+        "pretty_print": "Tusk Fossil",
+        "value": 50000,
+    },
+    "UGLY_FOSSIL": {
+        "pretty_print": "Ugly Fossil",
+        "value": 50000,
+    },
+    "WEBBED_FOSSIL": {
+        "pretty_print": "Webbed Fossil",
+        "value": 50000,
+    },
+    "SUNFLOWER_OIL": {
+        "pretty_print": "Sunflower Oil",
+        "value": 20000,
+    },
     "ENCHANTED_SUNFLOWER": {
         "pretty_print": "Sunflower Oil (Crafted)",
         "count": 9,
         "value": 20000,
     },
-    "SUNFLOWER_OIL": {
-        "pretty_print": "Sunflower Oil",
-        "value": 20000,
+    "COALROOT": {
+        "pretty_print": "Coalroot",
+        "value": 5000,
     },
 }
 
